@@ -3,257 +3,40 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Hakeem Harris | website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Hakeem Harris | Portfolio</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Inter:wght@400;500&display=swap"
         rel="stylesheet">
-    <style>
-        :root {
-            --bg: #f6f7fb;
-            --surface: #ffffff;
-            --ink: #0f1222;
-            --muted: #62667a;
-            --line: #e3e6f0;
-            --accent: #5b5bf0;
-            --accent-soft: #ececff;
-            --glow: rgba(91, 91, 240, .16);
-            --radius: 16px;
-            box-sizing: border-box;
-        }
 
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg: #0e1018;
-                --surface: #151826;
-                --ink: #eef0f8;
-                --muted: #9096ad;
-                --line: #262b40;
-                --accent: #8b8cff;
-                --accent-soft: #23264a;
-                --glow: rgba(139, 140, 255, .18);
-                color-scheme: dark;
-            }
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            color: var(--ink);
-            background:
-                radial-gradient(900px 420px at 15% -10%, var(--glow), transparent 70%),
-                var(--bg);
-            background-repeat: no-repeat;
-            font: 400 17px/1.6 "Inter", system-ui, sans-serif;
-            -webkit-font-smoothing: antialiased;
-        }
-
-        main {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 96px 24px 72px;
-        }
-
-        h1 {
-            font: 700 clamp(2.2rem, 6vw, 3.8rem)/1.08 "Sora", system-ui, sans-serif;
-            letter-spacing: -0.035em;
-            margin: 0 0 20px;
-            max-width: 16em;
-        }
-
-        .intro {
-            max-width: 36em;
-            color: var(--muted);
-            margin: 0 0 48px;
-            font-size: 1.12rem;
-        }
-
-
-
-        .social-links a {
-            color: var(--ink);
-            font-size: .92rem;
-            font-weight: 500;
-            text-decoration: none;
-            padding: 8px 16px;
-            border: 1px solid var(--line);
-            border-radius: 999px;
-            transition: background .15s, color .15s, border-color .15s;
-        }
-
-        .social-links a:hover {
-            background: var(--accent);
-            border-color: var(--accent);
-            color: #fff;
-        }
-
-        .filters {
-            display: inline-flex;
-            flex-wrap: wrap;
-            gap: 4px;
-            padding: 4px;
-            margin: 32px 0 28px;
-            background: var(--surface);
-            border: 1px solid var(--line);
-            border-radius: 999px;
-        }
-
-        .filters button {
-            font: 500 .92rem "Inter", sans-serif;
-            color: var(--muted);
-            background: transparent;
-            border: 0;
-            border-radius: 999px;
-            padding: 8px 18px;
-            cursor: pointer;
-            transition: background .15s, color .15s;
-        }
-
-        .filters button:hover {
-            color: var(--ink);
-        }
-
-        .filters button[aria-pressed="true"] {
-            background: var(--ink);
-            color: var(--bg);
-        }
-
-        .filters button:focus-visible,
-        a:focus-visible {
-            outline: 3px solid var(--accent);
-            outline-offset: 2px;
-        }
-
-        ul.projects {
-            list-style: none;
-            margin: 0;
-            padding: 0;
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
-            gap: 20px;
-        }
-
-        .projects li {
-            display: flex;
-            flex-direction: column;
-            padding: 26px;
-            background: var(--surface);
-            border: 1px solid var(--line);
-            border-radius: var(--radius);
-            transition: border-color .2s;
-        }
-
-        .projects li:hover {
-            border-color: var(--accent);
-        }
-
-        .projects li[hidden] {
-            display: none;
-        }
-
-        .projects h2 {
-            font: 700 1.3rem/1.25 "Sora", sans-serif;
-            letter-spacing: -0.02em;
-            margin: 0;
-        }
-
-        .projects p {
-            margin: 10px 0 0;
-            color: var(--muted);
-            font-size: .98rem;
-        }
-
-        .stack {
-            align-self: flex-start;
-            margin-top: 16px;
-            padding: 4px 12px;
-            font-size: .82rem;
-            font-weight: 500;
-            color: var(--accent);
-            background: var(--accent-soft);
-            border-radius: 999px;
-        }
-
-        .stack-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 16px;
-        }
-
-        .stack-list .stack {
-            margin-top: 0;
-        }
-
-        .links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 0;
-            padding-top: 24px;
-        }
-
-        .links a {
-            color: var(--ink);
-            font-size: .92rem;
-            font-weight: 500;
-            text-decoration: none;
-            padding: 8px 16px;
-            border: 1px solid var(--line);
-            border-radius: 10px;
-            transition: background .15s, color .15s, border-color .15s;
-        }
-
-        .links a:hover {
-            background: var(--accent);
-            border-color: var(--accent);
-            color: #fff;
-        }
-
-        footer {
-            margin-top: 72px;
-            padding-top: 24px;
-            border-top: 1px solid var(--line);
-            color: var(--muted);
-            font-size: .95rem;
-        }
-
-        footer a {
-            color: var(--ink);
-            text-underline-offset: 3px;
-        }
-
-        footer a:hover {
-            color: var(--accent);
-        }
-
-        @media (max-width: 560px) {
-            main {
-                padding-top: 56px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="CSS/style.css">
 </head>
 
 <body>
     <main>
         <h1>Hakeem Harris</h1>
-        <h1 class="intro">Computer Science Student @ University of Michigan</h1>
-        <h1 class="intro">Building software projects and exploring new technologies.</h1>
-        <div>
-            <nav class="social-links" aria-label="Social links">
-                <a href="https://github.com/KeemD0T?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/hakeem-harris-3344672b3/" target="_blank"
-                    rel="noopener noreferrer">LinkedIn </a>
-                <a href="mailto:keemdot@umich.edu">Email</a>
-            </nav>
 
-        </div>
+        <p class="intro">
+            Computer Science Student @ University of Michigan
+        </p>
+
+        <p class="intro">
+            Building software projects and exploring new technologies.
+        </p>
+
+        <nav class="social-links" aria-label="Social links">
+            <a href="https://github.com/KeemD0T?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+            <a href="https://www.linkedin.com/in/hakeem-harris-3344672b3/" target="_blank"
+                rel="noopener noreferrer">LinkedIn</a>
+
+            <a href="mailto:keemdot@umich.edu">Email</a>
+        </nav>
+
         <div class="filters" role="group" aria-label="Filter projects by language">
             <button aria-pressed="true" data-tag="all">All</button>
             <button aria-pressed="false" data-tag="java">Java</button>
@@ -264,84 +47,133 @@
         </div>
 
         <ul class="projects">
+
             <li data-tags="other">
                 <h2>Tower Defense Game</h2>
-                <p>A tower defense game that has an increasing difficulty as the player progresses through levels.
-                    There's an in-game currency system that allows players to purchase upgrades and new towers.
+
+                <p>
+                    A tower defense game that has increasing difficulty
+                    as the player progresses through levels. There's an
+                    in-game currency system that allows players to
+                    purchase upgrades and new towers.
                 </p>
+
                 <div class="stack">GDScript</div>
-                <div class="links"><a
-                        href="https://github.com/KeemD0T/MyProjects/tree/main/siege_control_pause_and_victory_screen/scripts">Code</a>
+
+                <div class="links">
+                    <a
+                        href="https://github.com/KeemD0T/MyProjects/tree/main/siege_control_pause_and_victory_screen/scripts">
+                        Code
+                    </a>
                 </div>
             </li>
 
-
-
-
             <li data-tags="java">
                 <h2>Movie Checkout System</h2>
-                <p>Developed a full-stack web application using Java, MySQL, CSS, and Spring MVC.
-                    Designed RESTful APIs for handling movie checkout and inventory management.
-                    Used layered architecture, including Controller, Service, and Entity layers.
+
+                <p>
+                    Developed a full-stack web application using Java,
+                    MySQL, CSS, and Spring MVC. Designed RESTful APIs
+                    for handling movie checkout and inventory management.
+                    Used layered architecture, including Controller,
+                    Service, and Entity layers.
                 </p>
+
                 <div class="stack-list">
                     <span class="stack">Java</span>
                     <span class="stack">MySQL</span>
                     <span class="stack">CSS</span>
                     <span class="stack">Spring MVC</span>
                 </div>
-                <div class="links"><a
-                        href="https://github.com/KeemD0T/MyProjects/tree/main/MovieCheckoutSystem/src/main/java/edu/wccnet/hharris/studentApp">Code</a>
+
+                <div class="links">
+                    <a
+                        href="https://github.com/KeemD0T/MyProjects/tree/main/MovieCheckoutSystem/src/main/java/edu/wccnet/hharris/studentApp">
+                        Code
+                    </a>
                 </div>
             </li>
 
             <li data-tags="c++">
                 <h2>LittleRed</h2>
-                <p>Building a lightweight, in-memory key-value database server in C++ using a layered architecture.
-                    The project is designed to support key-value storage
-                    and commands such as SET, GET, and DELETE, with plans to implement data persistence.
+
+                <p>
+                    Building a lightweight, in-memory key-value database
+                    server in C++ using a layered architecture. The project
+                    is designed to support key-value storage and commands
+                    such as SET, GET, and DELETE, with plans to implement
+                    data persistence.
                 </p>
+
                 <div class="stack-list">
                     <span class="stack">C++</span>
                 </div>
-                <div class="links"><a href="https://github.com/KeemD0T/LittleRed/tree/main/src">Code</a>
+
+                <div class="links">
+                    <a href="https://github.com/KeemD0T/LittleRed">
+                        Code
+                    </a>
                 </div>
             </li>
 
             <li data-tags="kotlin">
-                <h2>Finance Tracker App </h2>
-                <p>Designed a DAO-based data persistence layer for database operations in Android Studio.
-                    Designed an MVVM architecture with ViewModel classes to separate the UI, logic, and database
-                    operations.
-                    Implemented input validation to prevent invalid data and improve data integrity.
+                <h2>Finance Tracker App</h2>
+
+                <p>
+                    Designed a DAO-based data persistence layer for
+                    database operations in Android Studio. Designed an
+                    MVVM architecture with ViewModel classes to separate
+                    the UI, logic, and database operations. Implemented
+                    input validation to prevent invalid data and improve
+                    data integrity.
                 </p>
+
                 <div class="stack-list">
                     <span class="stack">Kotlin</span>
                 </div>
-                <div class="links"><a
-                        href="https://github.com/KeemD0T/AndroidProjects/tree/main/Assignments/FinalProject/app/src/main/java/com/example/finalproject">Code</a>
+
+                <div class="links">
+                    <a
+                        href="https://github.com/KeemD0T/AndroidProjects/tree/main/Assignments/FinalProject/app/src/main/java/com/example/finalproject">
+                        Code
+                    </a>
                 </div>
             </li>
-
 
         </ul>
 
         <footer>
-            Contact: <a href="mailto:keemdot@umich.edu">keemdot@umich.edu</a> ·
-            <a href="https://github.com/KeemD0T?tab=repositories">GitHub</a> ·
+            Contact:
+            <a href="mailto:keemdot@umich.edu">keemdot@umich.edu</a>
+            ·
+            <a href="https://github.com/KeemD0T?tab=repositories">GitHub</a>
+            ·
             <a href="https://www.linkedin.com/in/hakeem-harris-3344672b3/">LinkedIn</a>
         </footer>
     </main>
+
     <script>
         (function () {
             var btns = document.querySelectorAll('.filters button');
             var items = document.querySelectorAll('.projects li');
+
             btns.forEach(function (b) {
                 b.addEventListener('click', function () {
                     var tag = b.getAttribute('data-tag');
-                    btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+
+                    btns.forEach(function (x) {
+                        x.setAttribute(
+                            'aria-pressed',
+                            x === b ? 'true' : 'false'
+                        );
+                    });
+
                     items.forEach(function (li) {
-                        var show = tag === 'all' || li.getAttribute('data-tags').split(' ').indexOf(tag) > -1;
+                        var show = tag === 'all' ||
+                            li.getAttribute('data-tags')
+                                .split(' ')
+                                .indexOf(tag) > -1;
+
                         li.hidden = !show;
                     });
                 });
