@@ -77,30 +77,25 @@
             <li data-tags="Python">
                 <h2>Jarvis</h2>
 
-                <p>
-                    A locally running AI assistant designed to operate on my personal computer.
+                <p>A locally running AI assistant designed to operate on my personal computer.
                     Built with Python and Ollama, Jarvis uses locally hosted large language models to understand and
-                    respond to user requests.
+                    respond to user requests.</p>
 
-                    The project is currently in its early stages and will evolve through multiple versions as I expand
-                    its capabilities and develop my software engineering skills.
+                <p>The project is currently in its early stages and will evolve through multiple versions as I expand
+                    its capabilities and develop my software engineering skills.</p>
 
-                    Development Roadmap
+                <p><strong>Development Roadmap</strong></p>
 
-                    Version 1.0 — Foundational AI Assistant: A lightweight AI assistant capable of answering questions
-                    and performing simple tasks.
+                <p><strong>Version 1.0 — Foundational AI Assistant:</strong> A lightweight AI assistant capable of
+                    answering questions
+                    and performing simple tasks.</p>
 
-                    Version 2.0 — Advanced AI Assistant: An expanded assistant with persistent conversation memory,
-                    improved context awareness, tool integration, and more advanced task execution.
 
-                    Long-Term Vision — Voice-Controlled Personal Assistant: A voice-activated assistant capable of
+                <p><strong>Long-Term Vision — Voice-Controlled Personal Assistant:</strong> A voice-activated assistant
+                    capable of
                     navigating my computer, interacting with the internet, and responding exclusively to my authorized
-                    voice.
+                    voice.</p>
 
-                    Goal: Build a modular, locally hosted personal AI assistant that progressively develops from a basic
-                    conversational tool into a more capable system for interacting with my computer and completing
-                    tasks.
-                </p>
 
                 <div class="stack">Python</div>
 
@@ -247,6 +242,18 @@
                 });
             });
         })();
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.2/Sortable.min.js"></script>
+    <script>
+        new Sortable(document.querySelector('ul.projects'), {
+            animation: 200,
+            ghostClass: 'drag-ghost',
+            filter: 'a',              // don't start a drag from the Code/Demo buttons
+            preventOnFilter: false,   // so those links still click normally
+            delay: 150,
+            delayOnTouchOnly: true
+        });
     </script>
 </body>
 
