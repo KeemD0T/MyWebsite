@@ -25,7 +25,8 @@
         </p>
 
         <p class="intro">
-            Building software projects and exploring new technologies.
+           CS student at Michiagn focused on becoming a well rounded SWE, 
+           seeking summer 2027 internships
         </p>
 
         <nav class="social-links" aria-label="Social links">
@@ -39,17 +40,41 @@
 
         <div class="filters" role="group" aria-label="Filter projects by language">
             <button aria-pressed="true" data-tag="all">All</button>
-            <button aria-pressed="false" data-tag="Python">Python</button>
-            <button aria-pressed="false" data-tag="java">Java</button>
-            <button aria-pressed="false" data-tag="kotlin">Kotlin</button>
-            <button aria-pressed="false" data-tag="php">PHP</button>
-            <button aria-pressed="false" data-tag="c++">C++</button>
-            <button aria-pressed="false" data-tag="other">Other</button>
+            <button aria-pressed="false" data-tag="Systems">Systems</button>
+            <button aria-pressed="false" data-tag="games">Games</button>
+            <button aria-pressed="false" data-tag="AI">AI</button>
+            <button aria-pressed="false" data-tag="web">web</button>
+            <button aria-pressed="false" data-tag="mobile">mobile</button>
+          
         </div>
 
         <ul class="projects">
+            <li data-tags="Systems">
+                <h2>Xrax Core</h2>
 
-            <li data-tags="other">
+                <p>
+                    Developing a cross-platform key-value database in C++ with a layered architecture.
+                    Implemented core database operations (SET, GET, DELETE) and an RAII-based socket management system.
+                    Building TCP client-server communication to enable remote database access, with plans for persistent
+                    storage and concurrent client connections.
+                </p>
+
+                <div class="stack-list">
+                    <span class="stack">C++</span>
+                    <span class="stack">Cmake</span>
+                    <span class="stack">Linux</span>
+                    <span class="stack">AWS</span>
+                    
+                </div>
+
+                    <div class="links">
+                        <a href="https://github.com/KeemD0T/LittleRed">
+                            Code
+                        </a>
+                    </div>
+            </li>
+
+            <li data-tags="games">
                 <h2>Tower Defense Game</h2>
 
                 <p>
@@ -74,15 +99,13 @@
 
 
             </li>
-            <li data-tags="Python">
+            <li data-tags="AI">
                 <h2>Jarvis</h2>
 
                 <p>A locally running AI assistant designed to operate on my personal computer.
                     Built with Python and Ollama, Jarvis uses locally hosted large language models to understand and
                     respond to user requests.</p>
 
-                <p>The project is currently in its early stages and will evolve through multiple versions as I expand
-                    its capabilities and develop my software engineering skills.</p>
 
                 <p><strong>Development Roadmap</strong></p>
 
@@ -110,7 +133,7 @@
 
 
             </li>
-            <li data-tags="java">
+            <li data-tags="web">
                 <h2>Movie Checkout System</h2>
 
                 <p>
@@ -136,29 +159,9 @@
                 </div>
             </li>
 
-            <li data-tags="c++">
-                <h2>LittleRed</h2>
 
-                <p>
-                    Building a lightweight, in-memory key-value database
-                    server in C++ using a layered architecture. The project
-                    is designed to support key-value storage and commands
-                    such as SET, GET, and DELETE, with plans to implement
-                    data persistence.
-                </p>
 
-                <div class="stack-list">
-                    <span class="stack">C++</span>
-                </div>
-
-                <div class="links">
-                    <a href="https://github.com/KeemD0T/LittleRed">
-                        Code
-                    </a>
-                </div>
-            </li>
-
-            <li data-tags="kotlin">
+            <li data-tags="mobile">
                 <h2>Finance Tracker App</h2>
 
                 <p>
@@ -184,7 +187,7 @@
                 </div>
             </li>
 
-            <li data-tags="php">
+            <li data-tags="web">
                 <h2>Contact Management website</h2>
 
                 <p>
